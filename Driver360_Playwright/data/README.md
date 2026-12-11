@@ -1,0 +1,1 @@
+Place the real input workbook here as `loads.xlsx`. The first worksheet must contain a `LoadID` header and IDs in the format three letters followed by digits. Invalid and duplicate rows are included in the report for review.
